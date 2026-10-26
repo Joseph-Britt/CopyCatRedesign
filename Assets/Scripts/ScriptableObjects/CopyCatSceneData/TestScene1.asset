@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cdf9c59e908d154f92d7c23092b58f7, type: 3}
+  m_Name: TestScene1
+  m_EditorClassIdentifier: Assembly-CSharp::CopyCatSceneDataSO
+  signs:
+  - {fileID: 11400000, guid: cbe752d197a3fe74983e0ad668e13973, type: 2}
+  - {fileID: 11400000, guid: afa07dfd9ac8ffb4a8f45662dd8ab4b6, type: 2}
+  - {fileID: 11400000, guid: 792bfa7b10ae24e48b239b0496bc952c, type: 2}
+  - {fileID: 11400000, guid: 794d8c875639e374699179aa8f5f03f0, type: 2}
+  phrase:
+  - {fileID: 11400000, guid: 794d8c875639e374699179aa8f5f03f0, type: 2}
