@@ -16,8 +16,9 @@ public class SLRBackupInput : MonoBehaviour {
         ShowInputField();
         await inputField.onSubmit;
         HideInputField();
-        string result = inputField.text;
+        string result = inputField.text.ToLower();
         resultText.text = result;
+        inputField.text = "";
         return result;
     }
 
