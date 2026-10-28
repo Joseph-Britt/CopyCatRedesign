@@ -10,12 +10,13 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0cdf9c59e908d154f92d7c23092b58f7, type: 3}
-  m_Name: TestScene1
+  m_Name: TestPhraseTask2
   m_EditorClassIdentifier: Assembly-CSharp::CopyCatSceneDataSO
-  signs:
+  signVocab:
   - {fileID: 11400000, guid: cbe752d197a3fe74983e0ad668e13973, type: 2}
-  - {fileID: 11400000, guid: afa07dfd9ac8ffb4a8f45662dd8ab4b6, type: 2}
-  - {fileID: 11400000, guid: 792bfa7b10ae24e48b239b0496bc952c, type: 2}
+  - {fileID: 11400000, guid: 4a3652677af996a459358eef19e57100, type: 2}
   - {fileID: 11400000, guid: 794d8c875639e374699179aa8f5f03f0, type: 2}
-  phrase:
-  - {fileID: 11400000, guid: 794d8c875639e374699179aa8f5f03f0, type: 2}
+  - {fileID: 11400000, guid: 5a63baadc3196e0469ca944b4451fdc9, type: 2}
+  - {fileID: 11400000, guid: 9e1e16cc6384e7e44a30c60d8462391a, type: 2}
+  signPhrase:
+  - {fileID: 11400000, guid: 9e1e16cc6384e7e44a30c60d8462391a, type: 2}

@@ -79,7 +79,7 @@ public class InteractiveSLR : MonoBehaviour
 
     // Computed, not a bool field: with a static pipeline a per-instance flag goes stale the
     // moment a scene reload instantiates a fresh component against an already-open pipeline.
-    private bool isPipelineReady { get { return pipeline != null; } }
+    public bool isPipelineReady { get { return pipeline != null; } private set { } }
 
     private float _lastPresenceLog = 0f;
     // When the clip buffer was last emptied. The capture window for a trigger is the span
