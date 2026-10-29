@@ -3,15 +3,26 @@ using UnityEngine;
 
 public class SignObject : MonoBehaviour {
 
-
-    // TODO: upgrade this to handle abstract signs (e.g., colors, prepositions, etc.)
     [SerializeField] private SignSO signSO;
 
+    [Header("Highlighting")]
+    [SerializeField] private Color incorrectColor = Color.red;
+    private Renderer objectRenderer;
+    private Color originalColor = Color.white;
+
+    private void Awake() {
+        objectRenderer = GetComponentInChildren<Renderer>();
+        if (objectRenderer is SpriteRenderer spriteRenderer) {
+            originalColor = spriteRenderer.color;
+        }
+    }
 
     private void Start() {
-        GameManager.Instance.RegisterSignObject(this);
-        GameManager.Instance.OnPhraseStarted += GameManager_OnPhraseStarted;
-        GameManager.Instance.OnPhraseFailed += GameManager_OnPhraseFailed;
+        if (GameManager.Instance != null) {
+            GameManager.Instance.RegisterSignObject(this);
+            GameManager.Instance.OnPhraseStarted += GameManager_OnPhraseStarted;
+            GameManager.Instance.OnPhraseFailed += GameManager_OnPhraseFailed;
+        }
     }
 
     private void GameManager_OnPhraseStarted(object sender, System.EventArgs _) {
@@ -19,10 +30,8 @@ public class SignObject : MonoBehaviour {
     }
 
     private void GameManager_OnPhraseFailed(object sender, Dictionary<SignSO, string> errors) {
-        if (errors.TryGetValue(signSO, out string inputSign)) {
+        if (signSO != null && errors.TryGetValue(signSO, out string inputSign)) {
             HighlightIncorrect(inputSign);
-        } else {
-            HighlightCorrect();
         }
     }
 
@@ -31,17 +40,20 @@ public class SignObject : MonoBehaviour {
     }
 
     public void HighlightCorrect() {
-        // TODO: may or may not need to implement => do we want to highlight correct or just incorrect?
+        // Optional
     }
 
     public void HighlightIncorrect(string inputSign) {
-        // TODO: highlight object to mark it incorrect (for now, we can just highlight objects and not worry about abstract signs like colors, on/below, etc.)
-        // signSO.label is the correct sign they should've signed, inputSign is the incorrect one they actually signed instead (if you wanna do anything with those)
-        Debug.Log(this + " was incorrect");
+        Debug.Log(gameObject.name + " (" + signSO?.label + ") was incorrect! Received: " + inputSign);
+        
+        if (objectRenderer is SpriteRenderer spriteRenderer) {
+            spriteRenderer.color = incorrectColor; // Turns sprite red
+        }
     }
 
     public void RemoveHighlight() {
-        // TODO: remove the highlight from the object (this will be used to clear the feedback when we try again)
+        if (objectRenderer is SpriteRenderer spriteRenderer) {
+            spriteRenderer.color = originalColor; // Restores original color
+        }
     }
-
 }

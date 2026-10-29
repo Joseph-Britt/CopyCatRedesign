@@ -75,7 +75,7 @@ TextureImporter:
       213: 21300046
     second: orange_monkey_spritesheet_23
   externalObjects: {}
-  serializedVersion: 12
+  serializedVersion: 13
   mipmaps:
     mipMapMode: 0
     enableMipMap: 0
@@ -92,11 +92,12 @@ TextureImporter:
     externalNormalMap: 0
     heightScale: 0.25
     normalMapFilter: 0
+    flipGreenChannel: 0
   isReadable: 0
   streamingMipmaps: 0
   streamingMipmapsPriority: 0
   vTOnly: 0
-  ignoreMasterTextureLimit: 0
+  ignoreMipmapLimit: 0
   grayScaleToAlpha: 0
   generateCubemap: 6
   cubemapConvolution: 0
@@ -124,7 +125,9 @@ TextureImporter:
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 1
+  spriteTessellationMethod: 0
   spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
@@ -135,9 +138,10 @@ TextureImporter:
   textureFormatSet: 0
   ignorePngGamma: 0
   applyGammaDecoding: 1
+  swizzle: 50462976
   cookieLightType: 1
   platformSettings:
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -147,9 +151,10 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 1
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: Standalone
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -159,10 +164,11 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 1
-  - serializedVersion: 3
-    buildTarget: iPhone
+  - serializedVersion: 4
+    buildTarget: iOS
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
@@ -171,9 +177,10 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 1
-  - serializedVersion: 3
+  - serializedVersion: 4
     buildTarget: Android
     maxTextureSize: 2048
     resizeAlgorithm: 0
@@ -183,6 +190,7 @@ TextureImporter:
     crunchedCompression: 0
     allowsAlphaSplitting: 0
     overridden: 0
+    ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 1
   spriteSheet:
@@ -192,13 +200,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 6000
-        width: 1200
-        height: 1200
+        x: 104
+        y: 6087
+        width: 1023
+        height: 1027
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -213,13 +222,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_1
       rect:
         serializedVersion: 2
-        x: 1200
-        y: 6000
-        width: 1200
-        height: 1200
+        x: 1306
+        y: 6087
+        width: 1024
+        height: 1027
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -234,13 +244,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_2
       rect:
         serializedVersion: 2
-        x: 2400
-        y: 6000
-        width: 1200
-        height: 1200
+        x: 2506
+        y: 6087
+        width: 1023
+        height: 1027
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -255,13 +266,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_3
       rect:
         serializedVersion: 2
-        x: 3600
-        y: 6000
-        width: 1200
-        height: 1200
+        x: 3705
+        y: 6087
+        width: 995
+        height: 1027
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -276,13 +288,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_4
       rect:
         serializedVersion: 2
-        x: 0
-        y: 4800
-        width: 1200
-        height: 1200
+        x: 104
+        y: 4885
+        width: 991
+        height: 1030
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -297,13 +310,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_5
       rect:
         serializedVersion: 2
-        x: 1200
-        y: 4800
-        width: 1200
-        height: 1200
+        x: 1306
+        y: 4885
+        width: 988
+        height: 1030
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -318,13 +332,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_6
       rect:
         serializedVersion: 2
-        x: 2400
-        y: 4800
-        width: 1200
-        height: 1200
+        x: 2506
+        y: 4885
+        width: 988
+        height: 1030
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -339,13 +354,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_7
       rect:
         serializedVersion: 2
-        x: 3600
-        y: 4800
-        width: 1200
-        height: 1200
+        x: 3705
+        y: 4885
+        width: 991
+        height: 1030
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -360,13 +376,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_8
       rect:
         serializedVersion: 2
-        x: 0
-        y: 3600
-        width: 1200
-        height: 1200
+        x: 104
+        y: 3686
+        width: 991
+        height: 1027
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -381,13 +398,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_9
       rect:
         serializedVersion: 2
-        x: 1200
-        y: 3600
-        width: 1200
-        height: 1200
+        x: 1306
+        y: 3686
+        width: 988
+        height: 1027
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -402,13 +420,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_10
       rect:
         serializedVersion: 2
-        x: 2400
-        y: 3600
-        width: 1200
-        height: 1200
+        x: 2506
+        y: 3686
+        width: 988
+        height: 1027
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -423,13 +442,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_11
       rect:
         serializedVersion: 2
-        x: 3600
-        y: 3600
-        width: 1200
-        height: 1200
+        x: 3705
+        y: 3686
+        width: 991
+        height: 1027
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -444,13 +464,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_12
       rect:
         serializedVersion: 2
-        x: 0
-        y: 2400
-        width: 1200
-        height: 1200
+        x: 104
+        y: 2487
+        width: 991
+        height: 1027
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -465,13 +486,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_13
       rect:
         serializedVersion: 2
-        x: 1200
-        y: 2400
-        width: 1200
-        height: 1200
+        x: 1306
+        y: 2487
+        width: 988
+        height: 1027
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -486,13 +508,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_14
       rect:
         serializedVersion: 2
-        x: 2400
-        y: 2400
-        width: 1200
-        height: 1200
+        x: 2506
+        y: 2487
+        width: 988
+        height: 1027
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -507,13 +530,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_15
       rect:
         serializedVersion: 2
-        x: 3600
-        y: 2400
-        width: 1200
-        height: 1200
+        x: 3705
+        y: 2487
+        width: 991
+        height: 1027
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -528,13 +552,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_16
       rect:
         serializedVersion: 2
-        x: 0
-        y: 1200
-        width: 1200
-        height: 1200
+        x: 104
+        y: 1285
+        width: 991
+        height: 1030
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -549,13 +574,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_17
       rect:
         serializedVersion: 2
-        x: 1200
-        y: 1200
-        width: 1200
-        height: 1200
+        x: 1306
+        y: 1285
+        width: 988
+        height: 1030
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -570,13 +596,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_18
       rect:
         serializedVersion: 2
-        x: 2400
-        y: 1200
-        width: 1200
-        height: 1200
+        x: 2506
+        y: 1285
+        width: 988
+        height: 1030
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -591,13 +618,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_19
       rect:
         serializedVersion: 2
-        x: 3600
-        y: 1200
-        width: 1200
-        height: 1200
+        x: 3705
+        y: 1285
+        width: 991
+        height: 1030
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -612,13 +640,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_20
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1200
-        height: 1200
+        x: 104
+        y: 86
+        width: 991
+        height: 1027
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -633,13 +662,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_21
       rect:
         serializedVersion: 2
-        x: 1200
-        y: 0
-        width: 1200
-        height: 1200
+        x: 1306
+        y: 86
+        width: 988
+        height: 1027
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -654,13 +684,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_22
       rect:
         serializedVersion: 2
-        x: 2400
-        y: 0
-        width: 1200
-        height: 1200
+        x: 2506
+        y: 86
+        width: 991
+        height: 1027
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -675,13 +706,14 @@ TextureImporter:
       name: orange_monkey_spritesheet_23
       rect:
         serializedVersion: 2
-        x: 3600
-        y: 0
-        width: 1200
-        height: 1200
+        x: 3705
+        y: 86
+        width: 1030
+        height: 1027
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
@@ -693,15 +725,20 @@ TextureImporter:
       edges: []
       weights: []
     outline: []
+    customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 340d79c41cf7f45e58267af832271875
     internalID: 0
     vertices: []
     indices: 
     edges: []
     weights: []
     secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       orange_monkey_spritesheet_0: 21300000
       orange_monkey_spritesheet_1: 21300002
@@ -727,9 +764,8 @@ TextureImporter:
       orange_monkey_spritesheet_7: 21300014
       orange_monkey_spritesheet_8: 21300016
       orange_monkey_spritesheet_9: 21300018
-  spritePackingTag: 
+  mipmapLimitGroupName: 
   pSDRemoveMatte: 0
-  pSDShowRemoveMatteOption: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 

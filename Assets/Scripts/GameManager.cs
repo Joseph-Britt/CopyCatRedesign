@@ -53,8 +53,17 @@ public class GameManager : MonoBehaviour {
             //foreach (KeyValuePair<SignSO, string> error in errors) {
             //    Debug.Log(error.Key.label + " was incorrectly signed as " + error.Value);
             //}
+            // Explicitly tell each registered SignObject that failed to highlight
+            foreach (KeyValuePair<SignSO, string> error in errors) {
+                if (TryGetSignObjects(error.Key, out List<SignObject> objectList)) {
+                    foreach (SignObject obj in objectList) {
+                        obj.HighlightIncorrect(error.Value);
+                    }
+                }
+            }
         }
     }
+
 
     public void RegisterSignObject(SignObject signObject) {
         if (signObjects.TryGetValue(signObject.GetSignSO(), out List<SignObject> objectList)) {
