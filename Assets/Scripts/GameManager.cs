@@ -42,27 +42,43 @@ public class GameManager : MonoBehaviour {
     }
 
     private void SLRInputManager_OnPhraseCompleted(object sender, string[] inputPhrase) {
-        // TODO: remove eventually
-        // Debug to check input
-        if (phraseTaskSO.CheckPhrase(inputPhrase, out Dictionary<SignSO, string> errors)) {
-            Debug.Log("Passed!");
-            OnPhrasePassed?.Invoke(this, EventArgs.Empty);
-        } else {
-            Debug.Log("Failed :(");
-            OnPhraseFailed?.Invoke(this, errors);
-            //foreach (KeyValuePair<SignSO, string> error in errors) {
-            //    Debug.Log(error.Key.label + " was incorrectly signed as " + error.Value);
-            //}
-            // Explicitly tell each registered SignObject that failed to highlight
-            foreach (KeyValuePair<SignSO, string> error in errors) {
-                if (TryGetSignObjects(error.Key, out List<SignObject> objectList)) {
-                    foreach (SignObject obj in objectList) {
-                        obj.HighlightIncorrect(error.Value);
-                    }
-                }
+    if (phraseTaskSO.CheckPhrase(inputPhrase, out Dictionary<SignSO, string> errors)) {
+        Debug.Log("Passed!");
+
+        // All signs in the phrase were correct -> Highlight every sign object as correct
+        foreach (var pair in signObjects) {
+            foreach (SignObject obj in pair.Value) {
+                obj.HighlightCorrect();
             }
         }
+
+        OnPhrasePassed?.Invoke(this, EventArgs.Empty);
+    } else {
+        Debug.Log("Failed :(");
+
+        // Loop through ALL registered sign objects in the scene
+        foreach (var pair in signObjects) {
+            SignSO currentSignSO = pair.Key;
+            List<SignObject> objects = pair.Value;
+
+            // Check if this sign object is in the errors dictionary
+            if (errors.TryGetValue(currentSignSO, out string inputSign)) {
+                // Sign was incorrect
+                foreach (SignObject obj in objects) {
+                    obj.HighlightIncorrect(inputSign);
+                }
+            } 
+            // else {
+            //     // Sign was correct!
+            //     foreach (SignObject obj in objects) {
+            //         obj.HighlightCorrect();
+            //     }
+            // }
+        }
+
+        OnPhraseFailed?.Invoke(this, errors);
     }
+}
 
 
     public void RegisterSignObject(SignObject signObject) {

@@ -9,6 +9,7 @@ public class SignObject : MonoBehaviour {
     [SerializeField] private Color incorrectColor = Color.red;
     private Renderer objectRenderer;
     private Color originalColor = Color.white;
+    [SerializeField] private GameObject correctSpriteObject;
 
     private void Awake() {
         objectRenderer = GetComponentInChildren<Renderer>();
@@ -40,7 +41,10 @@ public class SignObject : MonoBehaviour {
     }
 
     public void HighlightCorrect() {
-        // Optional
+        Debug.Log(gameObject.name + " HighlightCorrect WAS CALLED!");
+        if (correctSpriteObject != null) {
+        correctSpriteObject.SetActive(true);
+    }
     }
 
     public void HighlightIncorrect(string inputSign) {
@@ -55,5 +59,8 @@ public class SignObject : MonoBehaviour {
         if (objectRenderer is SpriteRenderer spriteRenderer) {
             spriteRenderer.color = originalColor; // Restores original color
         }
+        if (correctSpriteObject != null) {
+        correctSpriteObject.SetActive(false); // <-- Add this line
+    }
     }
 }
