@@ -35,51 +35,20 @@ public class GameManager : MonoBehaviour {
         signObjects = new Dictionary<SignSO, List<SignObject>>();
     }
 
-
     private void Start() {
         slrInputManager.OnPhraseCompleted += SLRInputManager_OnPhraseCompleted;
-        slrInputManager.UpdateVocab(phraseTaskSO.GetVocab());
+        slrInputManager.Focus(phraseTaskSO.GetVocab());
     }
 
     private void SLRInputManager_OnPhraseCompleted(object sender, string[] inputPhrase) {
     if (phraseTaskSO.CheckPhrase(inputPhrase, out Dictionary<SignSO, string> errors)) {
         Debug.Log("Passed!");
-
-        // All signs in the phrase were correct -> Highlight every sign object as correct
-        foreach (var pair in signObjects) {
-            foreach (SignObject obj in pair.Value) {
-                obj.HighlightCorrect();
-            }
-        }
-
         OnPhrasePassed?.Invoke(this, EventArgs.Empty);
     } else {
         Debug.Log("Failed :(");
-
-        // Loop through ALL registered sign objects in the scene
-        foreach (var pair in signObjects) {
-            SignSO currentSignSO = pair.Key;
-            List<SignObject> objects = pair.Value;
-
-            // Check if this sign object is in the errors dictionary
-            if (errors.TryGetValue(currentSignSO, out string inputSign)) {
-                // Sign was incorrect
-                foreach (SignObject obj in objects) {
-                    obj.HighlightIncorrect(inputSign);
-                }
-            } 
-            // else {
-            //     // Sign was correct!
-            //     foreach (SignObject obj in objects) {
-            //         obj.HighlightCorrect();
-            //     }
-            // }
-        }
-
         OnPhraseFailed?.Invoke(this, errors);
     }
 }
-
 
     public void RegisterSignObject(SignObject signObject) {
         if (signObjects.TryGetValue(signObject.GetSignSO(), out List<SignObject> objectList)) {

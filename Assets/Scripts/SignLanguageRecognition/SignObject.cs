@@ -40,14 +40,14 @@ public class SignObject : MonoBehaviour {
         return signSO;
     }
 
-    public void HighlightCorrect() {
+    private void HighlightCorrect() {
         Debug.Log(gameObject.name + " HighlightCorrect WAS CALLED!");
         if (correctSpriteObject != null) {
-        correctSpriteObject.SetActive(true);
-    }
+            correctSpriteObject.SetActive(true);
+        }
     }
 
-    public void HighlightIncorrect(string inputSign) {
+    private void HighlightIncorrect(string inputSign) {
         Debug.Log(gameObject.name + " (" + signSO?.label + ") was incorrect! Received: " + inputSign);
         
         if (objectRenderer is SpriteRenderer spriteRenderer) {
@@ -55,12 +55,12 @@ public class SignObject : MonoBehaviour {
         }
     }
 
-    public void RemoveHighlight() {
+    private void RemoveHighlight() {
         if (objectRenderer is SpriteRenderer spriteRenderer) {
             spriteRenderer.color = originalColor; // Restores original color
         }
         if (correctSpriteObject != null) {
-        correctSpriteObject.SetActive(false); // <-- Add this line
-    }
+            correctSpriteObject.SetActive(false); // <-- Add this line
+        }
     }
 }
