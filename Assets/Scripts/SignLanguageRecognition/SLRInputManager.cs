@@ -21,7 +21,7 @@ public class SLRInputManager : MonoBehaviour {
 
 
     public async Awaitable TriggerRecognizerPhrase(int phraseLength = 3, float delay = 3f) {
-        //recognizer.Clear();
+        recognizer.Clear();
         phrase = new string[phraseLength];
         for (int i = 0; i < phrase.Length; i++) {
             phrase[i] = await TriggerRecognizer(delay);

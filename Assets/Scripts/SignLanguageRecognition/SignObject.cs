@@ -22,8 +22,13 @@ public class SignObject : MonoBehaviour {
         if (GameManager.Instance != null) {
             GameManager.Instance.RegisterSignObject(this);
             GameManager.Instance.OnPhraseStarted += GameManager_OnPhraseStarted;
+            GameManager.Instance.OnPhrasePassed += Instance_OnPhrasePassed;
             GameManager.Instance.OnPhraseFailed += GameManager_OnPhraseFailed;
         }
+    }
+
+    private void Instance_OnPhrasePassed(object sender, System.EventArgs _) {
+        HighlightCorrect();
     }
 
     private void GameManager_OnPhraseStarted(object sender, System.EventArgs _) {
