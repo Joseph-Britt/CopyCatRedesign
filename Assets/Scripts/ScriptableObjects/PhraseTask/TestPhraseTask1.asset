@@ -18,6 +18,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 794d8c875639e374699179aa8f5f03f0, type: 2}
   - {fileID: 11400000, guid: 5a63baadc3196e0469ca944b4451fdc9, type: 2}
   - {fileID: 11400000, guid: afa07dfd9ac8ffb4a8f45662dd8ab4b6, type: 2}
+  - {fileID: 11400000, guid: 8f4fdee8712a79f4ebedace108bb970d, type: 2}
   signPhrase:
   - {fileID: 11400000, guid: 792bfa7b10ae24e48b239b0496bc952c, type: 2}
   - {fileID: 11400000, guid: 5a63baadc3196e0469ca944b4451fdc9, type: 2}

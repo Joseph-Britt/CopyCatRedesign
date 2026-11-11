@@ -19,6 +19,8 @@ public class GameManager : MonoBehaviour {
 
     [SerializeField] private SLRInputManager slrInputManager;
     [SerializeField] private PhraseTaskSO phraseTaskSO;
+    [Tooltip("Whether to focus the recognizer on the vocabulary provided in the PhraseTaskSO or allow all signs in the set.")]
+    [SerializeField] private bool focus = true;
 
 
     private Dictionary<SignSO, List<SignObject>> signObjects;
@@ -37,7 +39,9 @@ public class GameManager : MonoBehaviour {
 
     private void Start() {
         slrInputManager.OnPhraseCompleted += SLRInputManager_OnPhraseCompleted;
-        slrInputManager.Focus(phraseTaskSO.GetVocab());
+        if (focus) {
+            slrInputManager.Focus(phraseTaskSO.GetVocab());
+        }
     }
 
     private void SLRInputManager_OnPhraseCompleted(object sender, string[] inputPhrase) {
