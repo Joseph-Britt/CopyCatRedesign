@@ -10,6 +10,6 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 511a0aa2532ec8346b5aba9294dd0e07, type: 3}
-  m_Name: Yellow
+  m_Name: Red
   m_EditorClassIdentifier: Assembly-CSharp::SignSO
-  label: Yellow
+  isDescriptor: 1

@@ -3,24 +3,30 @@ using UnityEngine;
 
 public class SignObject : MonoBehaviour {
 
-    [SerializeField] private SignSO signSO;
+
+    [SerializeField] private List<SignSO> description;
 
     [Header("Highlighting")]
     [SerializeField] private Color incorrectColor = Color.red;
+    [SerializeField] private GameObject correctSpriteObject;
+    
+    
     private Renderer objectRenderer;
     private Color originalColor = Color.white;
-    [SerializeField] private GameObject correctSpriteObject;
+    private Descriptor descriptor;
+
 
     private void Awake() {
         objectRenderer = GetComponentInChildren<Renderer>();
         if (objectRenderer is SpriteRenderer spriteRenderer) {
             originalColor = spriteRenderer.color;
         }
+        descriptor = new Descriptor(description);
     }
 
     private void Start() {
         if (GameManager.Instance != null) {
-            GameManager.Instance.RegisterSignObject(this);
+            //GameManager.Instance.RegisterSignObject(this);
             GameManager.Instance.OnPhraseStarted += GameManager_OnPhraseStarted;
             GameManager.Instance.OnPhrasePassed += Instance_OnPhrasePassed;
             GameManager.Instance.OnPhraseFailed += GameManager_OnPhraseFailed;
@@ -35,14 +41,14 @@ public class SignObject : MonoBehaviour {
         RemoveHighlight();
     }
 
-    private void GameManager_OnPhraseFailed(object sender, Dictionary<SignSO, string> errors) {
-        if (signSO != null && errors.TryGetValue(signSO, out string inputSign)) {
-            HighlightIncorrect(inputSign);
+    private void GameManager_OnPhraseFailed(object sender, Dictionary<Descriptor, List<string>> errors) {
+        if (description != null && errors.TryGetValue(descriptor, out List<string> inputDescription)) {
+            HighlightIncorrect(inputDescription);
         }
     }
 
-    public SignSO GetSignSO() {
-        return signSO;
+    public Descriptor GetDescriptor() {
+        return descriptor;
     }
 
     private void HighlightCorrect() {
@@ -52,8 +58,8 @@ public class SignObject : MonoBehaviour {
         }
     }
 
-    private void HighlightIncorrect(string inputSign) {
-        Debug.Log(gameObject.name + " (" + signSO?.label + ") was incorrect! Received: " + inputSign);
+    private void HighlightIncorrect(List<string> inputDescription) {
+        Debug.Log(gameObject.name + " (" + descriptor.ToString() + ") was incorrect! Received: " + inputDescription);
         
         if (objectRenderer is SpriteRenderer spriteRenderer) {
             spriteRenderer.color = incorrectColor; // Turns sprite red

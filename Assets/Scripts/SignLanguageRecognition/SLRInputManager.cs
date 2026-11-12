@@ -21,6 +21,7 @@ public class SLRInputManager : MonoBehaviour {
 
 
     public async Awaitable TriggerRecognizerPhrase(int phraseLength = 3, float delay = 3f) {
+        recognizer.gameObject.SetActive(true);
         recognizer.Clear();
         phrase = new string[phraseLength];
         for (int i = 0; i < phrase.Length; i++) {
@@ -28,6 +29,7 @@ public class SLRInputManager : MonoBehaviour {
         }
         OnPhraseCompleted?.Invoke(this, phrase);
         phrase = null;
+        recognizer.gameObject.SetActive(false);
     }
 
     public async Awaitable<string> TriggerRecognizer(float delay) {
