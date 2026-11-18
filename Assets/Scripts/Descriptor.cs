@@ -15,6 +15,10 @@ public class Descriptor {
         return description;
     }
 
+    public string[] GetStringArray() {
+        return PhraseTaskSO.ToStringArray(description.ToArray());
+    }
+
     public override string ToString() {
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i < description.Count; i++) {

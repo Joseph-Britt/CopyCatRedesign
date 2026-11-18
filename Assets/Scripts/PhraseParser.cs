@@ -22,7 +22,6 @@ public class PhraseParser {
                 description = new List<SignSO>();
             }
         }
-        Debug.Log(this);
     }
 
     public List<Descriptor> GetDescriptors() {
@@ -53,15 +52,24 @@ public class PhraseParser {
         }
 
         bool phraseCorrect = true;
+        int inputPhraseIndex = 0;
         for (int d = 0; d < descriptors.Count; d++) {
+            // Build descriptor from input to check
             List<string> inputDescriptor = new List<string>();
-            for (int i = d; i < d + descriptors[d].GetDescription().Count; i++) {
-                inputDescriptor.Add(inputPhrase[i]);
+            for (int i = 0; i < descriptors[d].GetDescription().Count; i++) {
+                inputDescriptor.Add(inputPhrase[inputPhraseIndex + i]);
             }
-            if (!PhraseTaskSO.ToStringArray(descriptors[d].GetDescription().ToArray()).Equals(inputDescriptor.ToArray())) {
-                errors.Add(descriptors[d], inputDescriptor);
-                phraseCorrect = false;
-                continue;
+            inputPhraseIndex += descriptors[d].GetDescription().Count;
+
+            // Check input against correct phrase
+            string[] inputStrings = inputDescriptor.ToArray();
+            string[] correctStrings = descriptors[d].GetStringArray();
+            for (int j = 0; j < correctStrings.Length; j++) {
+                if (!inputStrings[j].Equals(correctStrings[j])) {
+                    errors.Add(descriptors[d], inputDescriptor);
+                    phraseCorrect = false;
+                    break;
+                }
             }
         }
         return phraseCorrect;

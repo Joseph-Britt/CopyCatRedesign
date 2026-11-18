@@ -222,7 +222,7 @@ GameObject:
   - component: {fileID: 243385778}
   - component: {fileID: 243385779}
   m_Layer: 0
-  m_Name: Monkey
+  m_Name: BlueMonkey
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -258,8 +258,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SignObject
   description:
-  - {fileID: 11400000, guid: a82089697511860499e162acc709824f, type: 2}
+  - {fileID: 11400000, guid: 5daacc879a6422944a9f8f4e2bf6a0f6, type: 2}
   - {fileID: 11400000, guid: 792bfa7b10ae24e48b239b0496bc952c, type: 2}
+  doHighlight: 1
   incorrectColor: {r: 1, g: 0, b: 0, a: 1}
   correctSpriteObject: {fileID: 449107391}
 --- !u!1 &246059794
@@ -273,7 +274,7 @@ GameObject:
   - component: {fileID: 246059795}
   - component: {fileID: 246059796}
   m_Layer: 0
-  m_Name: Monkey
+  m_Name: OrangeMonkey
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -311,6 +312,7 @@ MonoBehaviour:
   description:
   - {fileID: 11400000, guid: 47c844489c245a34b8c09c0b5dcebfb3, type: 2}
   - {fileID: 11400000, guid: 792bfa7b10ae24e48b239b0496bc952c, type: 2}
+  doHighlight: 0
   incorrectColor: {r: 1, g: 0, b: 0, a: 1}
   correctSpriteObject: {fileID: 449107391}
 --- !u!1 &316138423
@@ -1315,6 +1317,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SignObject
   description:
   - {fileID: 11400000, guid: 794d8c875639e374699179aa8f5f03f0, type: 2}
+  doHighlight: 1
   incorrectColor: {r: 1, g: 0, b: 0, a: 1}
   correctSpriteObject: {fileID: 0}
 --- !u!4 &619860804
@@ -1380,6 +1383,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SignObject
   description:
   - {fileID: 11400000, guid: 794d8c875639e374699179aa8f5f03f0, type: 2}
+  doHighlight: 0
   incorrectColor: {r: 1, g: 0, b: 0, a: 1}
   correctSpriteObject: {fileID: 0}
 --- !u!1 &835342855
@@ -1393,7 +1397,7 @@ GameObject:
   - component: {fileID: 835342856}
   - component: {fileID: 835342857}
   m_Layer: 0
-  m_Name: Monkey
+  m_Name: OrangeMonkey
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1463,8 +1467,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 22
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 8d1a7a658b4e0489281f8d2f2bf4d315, type: 3}
-  m_Color: {r: 1, g: 0.9067996, b: 0, a: 1}
+  m_Sprite: {fileID: 21300026, guid: 5eab4b2f04fb94c099d4fd1abad5d07e, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -2146,7 +2150,7 @@ GameObject:
   - component: {fileID: 1191536299}
   - component: {fileID: 1191536300}
   m_Layer: 0
-  m_Name: Monkey
+  m_Name: BlueMonkey
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2216,8 +2220,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 22
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 8d1a7a658b4e0489281f8d2f2bf4d315, type: 3}
-  m_Color: {r: 0, g: 1, b: 0.12896585, a: 1}
+  m_Sprite: {fileID: 21300002, guid: 016ae1c9570e14216ac25329457dce0b, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -2274,6 +2278,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SignObject
   description:
   - {fileID: 11400000, guid: 4a3652677af996a459358eef19e57100, type: 2}
+  doHighlight: 0
   incorrectColor: {r: 1, g: 0, b: 0, a: 1}
   correctSpriteObject: {fileID: 0}
 --- !u!1 &1219395595
@@ -2516,7 +2521,7 @@ Transform:
   m_GameObject: {fileID: 1318987812}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.18, y: -0.03, z: 0}
+  m_LocalPosition: {x: -7.11, y: 0.04, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2787,6 +2792,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SignObject
   description:
   - {fileID: 11400000, guid: 5a63baadc3196e0469ca944b4451fdc9, type: 2}
+  doHighlight: 1
   incorrectColor: {r: 1, g: 0, b: 0, a: 1}
   correctSpriteObject: {fileID: 0}
 --- !u!1 &1795265260

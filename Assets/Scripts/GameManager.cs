@@ -47,14 +47,20 @@ public class GameManager : MonoBehaviour {
     }
 
     private void SLRInputManager_OnPhraseCompleted(object sender, string[] inputPhrase) {
-    if (parser.CheckPhrase(inputPhrase, out Dictionary<Descriptor, List<string>> errors)) {
-        Debug.Log("Passed!");
-        OnPhrasePassed?.Invoke(this, EventArgs.Empty);
-    } else {
-        Debug.Log("Failed :(");
-        OnPhraseFailed?.Invoke(this, errors);
+        if (parser.CheckPhrase(inputPhrase, out Dictionary<Descriptor, List<string>> errors)) {
+            Debug.Log("Passed!");
+            OnPhrasePassed?.Invoke(this, EventArgs.Empty);
+        } else {
+            Debug.Log("Failed :(");
+            foreach((Descriptor d, List<string> s) in errors) {
+                Debug.Log(d.ToString() + " signed as:");
+                foreach (string error in s) {
+                    Debug.Log("\t" + error);
+                }
+            }
+            OnPhraseFailed?.Invoke(this, errors);
+        }
     }
-}
 
     //public void RegisterSignObject(SignObject signObject) {
     //    if (signObjects.TryGetValue(signObject.GetSignSO(), out List<SignObject> objectList)) {
