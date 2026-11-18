@@ -11,16 +11,16 @@ public class SignCountdownUI : MonoBehaviour {
     private float countdownTimer;
     private int signNumber;
     private string[] signingInstructions = {
-        "Sign first sign",
-        "Sign second sign",
-        "Sign third sign",
-        "Sign fourth sign",
-        "Sign fifth sign",
-        "Sign sixth sign",
-        "Sign seventh sign",
-        "Sign eighth sign",
-        "Sign nineth sign",
-        "Sign tenth sign",
+        "Perform first sign",
+        "Perform second sign",
+        "Perform third sign",
+        "Perform fourth sign",
+        "Perform fifth sign",
+        "Perform sixth sign",
+        "Perform seventh sign",
+        "Perform eighth sign",
+        "Perform nineth sign",
+        "Perform tenth sign",
     };
 
 
