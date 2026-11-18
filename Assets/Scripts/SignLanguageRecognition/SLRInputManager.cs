@@ -8,7 +8,11 @@ using UnityEngine.InputSystem;
 public class SLRInputManager : MonoBehaviour {
 
 
+    // Sign events
+    public event EventHandler<float> OnSignStarted;
     public event EventHandler<string> OnSignRecognized;
+    // Phrase events
+    public event EventHandler<int> OnPhraseStarted;
     public event EventHandler<string[]> OnPhraseCompleted;
 
 
@@ -20,20 +24,30 @@ public class SLRInputManager : MonoBehaviour {
     private static string[] phrase;
 
 
-    public async Awaitable TriggerRecognizerPhrase(int phraseLength = 3, float delay = 3f) {
+    public async Awaitable TriggerRecognizerPhrase(int phraseLength = 3, float signingDuration = 3f, float delayBetweenSigns = 0f) {
+        OnPhraseStarted?.Invoke(this, phraseLength);
         recognizer.gameObject.SetActive(true);
+        // Wait for camera to turn on
+        await Awaitable.WaitForSecondsAsync(1f);
         recognizer.Clear();
         phrase = new string[phraseLength];
         for (int i = 0; i < phrase.Length; i++) {
-            phrase[i] = await TriggerRecognizer(delay);
+            phrase[i] = await TriggerRecognizerAfterDelay(signingDuration);
+            if (i < phrase.Length - 1) {
+                await Awaitable.WaitForSecondsAsync(delayBetweenSigns);
+                recognizer.Clear();
+            }
         }
         OnPhraseCompleted?.Invoke(this, phrase);
         phrase = null;
         recognizer.gameObject.SetActive(false);
     }
 
-    public async Awaitable<string> TriggerRecognizer(float delay) {
-        await Awaitable.WaitForSecondsAsync(delay);
+    public async Awaitable<string> TriggerRecognizerAfterDelay(float delay = 3f) {
+        OnSignStarted?.Invoke(this, delay);
+        if (delay > 0f) {
+            await Awaitable.WaitForSecondsAsync(delay);
+        }
         recognizer.Trigger();
         (string label, float score) = await recognizer.Recognized;
         if (label == SignRecognition.NoSign) {

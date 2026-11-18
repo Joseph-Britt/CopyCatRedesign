@@ -24,6 +24,10 @@ public class PhraseParser {
         }
     }
 
+    public SignSO[] GetPhrase() {
+        return phrase;
+    }
+
     public List<Descriptor> GetDescriptors() {
         return descriptors;
     }
@@ -43,34 +47,35 @@ public class PhraseParser {
     /// Check if the input phrase matches the correct phrase for this task.
     /// </summary>
     /// <param name="inputPhrase">The input phrase to check</param>
-    /// <param name="errors">If the input phrase is incorrect, a Dictionary mapping descriptors (List<SignSO>) in the correct phrase to the descriptor (List<string>) that was incorrectly given instead</param>
+    /// <param name="descriptorErrors">If the input phrase is incorrect, a Dictionary mapping descriptors (List<SignSO>) in the correct phrase to the descriptor (List<string>) that was incorrectly given instead</param>
     /// <returns>Whether the input phrase matches the correct phrase for this task</returns>
-    public bool CheckPhrase(string[] inputPhrase, out Dictionary<Descriptor, List<string>> errors) {
-        errors = new Dictionary<Descriptor, List<string>>();
+    public bool CheckPhrase(string[] inputPhrase, out Dictionary<SignSO, string> stringErrors, out Dictionary<Descriptor, List<string>> descriptorErrors) {
+        stringErrors = new Dictionary<SignSO, string>();
+        descriptorErrors = new Dictionary<Descriptor, List<string>>();
         if (inputPhrase.Length != phrase.Length) {
             return false;
         }
 
         bool phraseCorrect = true;
-        int inputPhraseIndex = 0;
+        int phraseIndex = 0;
         for (int d = 0; d < descriptors.Count; d++) {
-            // Build descriptor from input to check
+            bool descriptorCorrect = true;
             List<string> inputDescriptor = new List<string>();
-            for (int i = 0; i < descriptors[d].GetDescription().Count; i++) {
-                inputDescriptor.Add(inputPhrase[inputPhraseIndex + i]);
-            }
-            inputPhraseIndex += descriptors[d].GetDescription().Count;
-
-            // Check input against correct phrase
-            string[] inputStrings = inputDescriptor.ToArray();
-            string[] correctStrings = descriptors[d].GetStringArray();
-            for (int j = 0; j < correctStrings.Length; j++) {
-                if (!inputStrings[j].Equals(correctStrings[j])) {
-                    errors.Add(descriptors[d], inputDescriptor);
-                    phraseCorrect = false;
-                    break;
+            // Loop through signs in dth descriptor
+            for (int i = phraseIndex; i < phraseIndex + descriptors[d].GetDescription().Count; i++) {
+                // Build input descriptor for output
+                inputDescriptor.Add(inputPhrase[i]);
+                // Check correctness string-by-string
+                if (!inputPhrase[i].Equals(phrase[i].label.ToLower())) {
+                    stringErrors.Add(phrase[i], inputPhrase[i]);
+                    descriptorCorrect = false;
                 }
             }
+            if (!descriptorCorrect) {
+                descriptorErrors.Add(descriptors[d], inputDescriptor);
+                phraseCorrect = false;
+            }
+            phraseIndex += descriptors[d].GetDescription().Count;
         }
         return phraseCorrect;
     }

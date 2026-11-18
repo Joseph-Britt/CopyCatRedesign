@@ -5,8 +5,20 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/JosephBritt/3 Phrase.unity
+    guid: 4dee1ea71dbf0f94a95fa97ff7cf0b78
+  - enabled: 1
+    path: Assets/Scenes/JosephBritt/4 Phrase.unity
+    guid: 93296dbc44069c746811dbb6d05c475c
+  - enabled: 1
+    path: Assets/Scenes/JosephBritt/5 Phrase.unity
+    guid: d98c6693e800d2b4d8be244749910c3c
+  - enabled: 1
+    path: Assets/Scenes/JosephBritt/Game Over.unity
+    guid: 5441076afd22dba41bb0d6269c48164d
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
