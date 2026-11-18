@@ -10,10 +10,10 @@ EditorBuildSettings:
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
     path: Assets/Scenes/JosephBritt/Tutorial.unity
-    guid: acce458c84e32914e92c7dff08f8cacc
+    guid: a46c877856957f64fabd23596b4c022b
   - enabled: 1
-    path: Assets/Scenes/JosephBritt/Practice 2 Phrase.unity
-    guid: f3d8f571d7d35974596e8597e320400e
+    path: Assets/Scenes/JosephBritt/PracticeB 2 Phrase.unity
+    guid: a86aeb656f5a2d643a6e07f5e1d61509
   - enabled: 1
     path: Assets/Scenes/JosephBritt/Tutorial End.unity
     guid: abad493467bab164fa4b777fa32d1e20

@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0cdf9c59e908d154f92d7c23092b58f7, type: 3}
-  m_Name: Practice 2 Phrase
+  m_Name: PracticeA 2 Phrase
   m_EditorClassIdentifier: Assembly-CSharp::CopyCatSceneDataSO
   signVocab:
   - {fileID: 11400000, guid: 5daacc879a6422944a9f8f4e2bf6a0f6, type: 2}
