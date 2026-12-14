@@ -31,14 +31,26 @@ MonoBehaviour:
     m_Compliance:
       m_Status: 0
       m_Violations: []
-  m_ScopedRegistries: []
-  m_UserSelectedRegistryName: 
+  m_ScopedRegistries:
+  - m_Id: scoped:project:SLRGTk beta
+    m_Name: SLRGTk beta
+    m_Url: https://signdata.cc.gatech.edu/res/toolkit/beta/unity/slrgtk
+    m_Scopes:
+    - edu.gatech.ccg
+    m_IsDefault: 0
+    m_IsUnityRegistry: 0
+    m_Capabilities: 0
+    m_ConfigSource: 4
+    m_Compliance:
+      m_Status: 0
+      m_Violations: []
+  m_UserSelectedRegistryName: SLRGTk beta
   m_UserAddingNewScopedRegistry: 0
   m_RegistryInfoDraft:
     m_Modified: 0
     m_ErrorMessage: 
     m_UserModificationsEntityId:
-      m_rawData: 1099511629230
+      m_rawData: 1099511639608
     m_OriginalEntityId:
-      m_rawData: 1099511629231
+      m_rawData: 1099511639609
   m_LoadAssets: 0

@@ -5,8 +5,47 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 0
+    path: Assets/Scenes/JosephBritt/Tutorial/Tutorial.unity
+    guid: a46c877856957f64fabd23596b4c022b
+  - enabled: 0
+    path: Assets/Scenes/JosephBritt/Levels/Practice Levels/PracticeB 2 Phrase.unity
+    guid: a86aeb656f5a2d643a6e07f5e1d61509
+  - enabled: 0
+    path: Assets/Scenes/JosephBritt/Tutorial/TutorialEnd.unity
+    guid: abad493467bab164fa4b777fa32d1e20
+  - enabled: 1
+    path: Assets/Scenes/JosephBritt/Levels/3 Phrase.unity
+    guid: 4dee1ea71dbf0f94a95fa97ff7cf0b78
+  - enabled: 1
+    path: Assets/Scenes/JosephBritt/Minigames/MinigameLevel1.unity
+    guid: af0fd74a8e104074baa8ba9756c57cf7
+  - enabled: 0
+    path: Assets/Scenes/JosephBritt/User Study/3 Phrase Survey.unity
+    guid: 8d5b2e4c5c7e25e4fa59900272bce5b6
+  - enabled: 1
+    path: Assets/Scenes/JosephBritt/Levels/4 Phrase.unity
+    guid: 93296dbc44069c746811dbb6d05c475c
+  - enabled: 1
+    path: Assets/Scenes/JosephBritt/Minigames/MinigameLevel2.unity
+    guid: e520ecd39b259c843b5f77e7fb810022
+  - enabled: 0
+    path: Assets/Scenes/JosephBritt/User Study/4 Phrase Survey.unity
+    guid: 024f33365fbfbfc4aaf907435ce63a00
+  - enabled: 1
+    path: Assets/Scenes/JosephBritt/Levels/5 Phrase.unity
+    guid: d98c6693e800d2b4d8be244749910c3c
+  - enabled: 1
+    path: Assets/Scenes/JosephBritt/Minigames/MinigameLevel3.unity
+    guid: 8d0fa8d66f43ea6408cf574a65d07713
+  - enabled: 0
+    path: Assets/Scenes/JosephBritt/User Study/5 Phrase Survey.unity
+    guid: 906c476300a5e9342afed529360c65fc
+  - enabled: 1
+    path: Assets/Scenes/JosephBritt/User Study/Game Over.unity
+    guid: 5441076afd22dba41bb0d6269c48164d
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
